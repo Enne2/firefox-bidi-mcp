@@ -26,7 +26,7 @@
     "automation",
     "copilot"
   ],
-  "author": "",
+  "author": "Matteo Benedetto",
   "license": "MIT",
   "engines": {
     "node": ">=18"

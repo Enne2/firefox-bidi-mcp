@@ -1,5 +1,13 @@
 # firefox-bidi-mcp
 
+<p align="center">
+  <img src="assets/logo.jpg" alt="firefox-bidi-mcp logo" width="220" />
+</p>
+
+<p align="center">
+  Created by Matteo Benedetto
+</p>
+
 A standalone Model Context Protocol (MCP) server for controlling an already-open Firefox instance through WebDriver BiDi.
 
 This project is designed for workflows where Firefox is started manually with remote debugging enabled and an MCP-compatible client, such as GitHub Copilot in VS Code, needs to inspect existing tabs instead of launching a new browser process.

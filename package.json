@@ -1,0 +1,40 @@
+{
+  "name": "firefox-bidi-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for controlling an already-open Firefox instance through WebDriver BiDi.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "firefox-bidi-mcp": "src/index.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    ".gitignore"
+  ],
+  "scripts": {
+    "start": "node src/index.mjs",
+    "check": "node --input-type=module -e \"import('./src/index.mjs').then(() => console.log('ok'))\""
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "firefox",
+    "webdriver-bidi",
+    "bidi",
+    "automation",
+    "copilot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.1"
+  }
+}
